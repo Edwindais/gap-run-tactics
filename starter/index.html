@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>风口接力 · 起始工程</title>
+<style>
+*{box-sizing:border-box}body{color:#fff1d8;background:#171b20;margin:0;font:16px/1.6 system-ui,sans-serif}
+main{width:min(96%,1170px);margin:1rem auto}header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px}header{justify-content:space-between}
+h1{font-size:24px}small{color:#a6c6cc;font-size:14px}button{font:inherit;background:#1e2a34;color:#e5e5e5;border:1px solid #655849;border-radius:6px;padding:6px 14px}button[aria-pressed=true]{color:#fac578;border-color:currentColor}
+canvas{display:block;max-width:100%;height:auto;border-radius:12px;cursor:crosshair;touch-action:none}
+output{display:block;padding:12px 0;color:#91eadc}code{color:#ffcc76}</style></head>
+<body><main><header><h1>风口接力　<small>起始工程 · 输入与画面</small></h1><nav><button id="one">1 维修车</button><button id="two">2 护卫车</button><button id="reset">清空输入</button></nav></header>
+<canvas id="field" width="1280" height="720" aria-label="峡谷网格地图"></canvas>
+<output id="out" aria-live="polite">加载中…</output><small>试着选车，点击格子并按 F、S 或空格。这个工程只显示输入。请在 <code>exercise.js</code> 中实现 R1–R4，规则见 <code>brief.md</code>。</small></main>
+<script src="map.js"></script><script src="exercise.js"></script><script src="view.js"></script></body></html>

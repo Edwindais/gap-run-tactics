@@ -1,0 +1,1022 @@
+[
+ {
+  "run": 1,
+  "player": 1,
+  "round": 1,
+  "commands": "ice 1A 2N +128 F 1B +184 1E end",
+  "phase": "won",
+  "tick": 345,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2830,
+  "energy": 1
+ },
+ {
+  "run": 2,
+  "player": 1,
+  "round": 1,
+  "commands": "ice 1A 2S +112 F 1B +152 1E end",
+  "phase": "won",
+  "tick": 297,
+  "hp": 2,
+  "bridge": "S",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2653,
+  "energy": 1
+ },
+ {
+  "run": 3,
+  "player": 1,
+  "round": 2,
+  "commands": "ice 1A 2N +124 F 1B +172 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 4,
+  "player": 1,
+  "round": 2,
+  "commands": "ice 1A 2N +82 2S +112 F 1B +136 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 2,
+  "bridge": null,
+  "progress": [
+   0,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 5,
+  "player": 1,
+  "round": 3,
+  "commands": "ice 1A 2N +124 F 1B +176 1E end",
+  "phase": "won",
+  "tick": 337,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2838,
+  "energy": 1
+ },
+ {
+  "run": 6,
+  "player": 1,
+  "round": 3,
+  "commands": "ice 1A 2@3,4 +82 2S +78 F 1B +136 1E end",
+  "phase": "won",
+  "tick": 329,
+  "hp": 3,
+  "bridge": "S",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2846,
+  "energy": 1
+ },
+ {
+  "run": 7,
+  "player": 2,
+  "round": 1,
+  "commands": "ice F 1A +120 1B +160 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   0,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 8,
+  "player": 2,
+  "round": 1,
+  "commands": "ice 1A 2N +88 2S +24 2N +104 F 1B +184 1E end",
+  "phase": "won",
+  "tick": 433,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2767,
+  "energy": 1
+ },
+ {
+  "run": 9,
+  "player": 2,
+  "round": 2,
+  "commands": "ice 1A 2N +124 F 1B +172 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 10,
+  "player": 2,
+  "round": 2,
+  "commands": "ice 1A 2S +100 F 1B +140 1E end",
+  "phase": "won",
+  "tick": 273,
+  "hp": 2,
+  "bridge": "S",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2652,
+  "energy": 1
+ },
+ {
+  "run": 11,
+  "player": 2,
+  "round": 3,
+  "commands": "ice 1A 2N +124 F 1B +176 1E end",
+  "phase": "won",
+  "tick": 337,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2838,
+  "energy": 1
+ },
+ {
+  "run": 12,
+  "player": 2,
+  "round": 3,
+  "commands": "ice 1A 2S +92 1B +136 1E end",
+  "phase": "won",
+  "tick": 265,
+  "hp": 1,
+  "bridge": "S",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2435,
+  "energy": 1
+ },
+ {
+  "run": 13,
+  "player": 5,
+  "round": 1,
+  "commands": "ice 1A 2S +105 1B F +145 1E end",
+  "phase": "won",
+  "tick": 289,
+  "hp": 2,
+  "bridge": "S",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2661,
+  "energy": 1
+ },
+ {
+  "run": 14,
+  "player": 5,
+  "round": 2,
+  "commands": "ice 1A 2N +120 1B F +180 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   0,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 15,
+  "player": 5,
+  "round": 3,
+  "commands": "ice 1A 2N +124 1B +170 1E end",
+  "phase": "won",
+  "tick": 329,
+  "hp": 1,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2396,
+  "energy": 1
+ },
+ {
+  "run": 16,
+  "player": 6,
+  "round": 1,
+  "commands": "ice 1A 2N +120 1B F +160 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   0,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 17,
+  "player": 6,
+  "round": 1,
+  "commands": "ice 1A 2S +120 1B F +120 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 2,
+  "bridge": "S",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 18,
+  "player": 6,
+  "round": 2,
+  "commands": "ice 1A 2N +120 1B +4 1B F +180 1E end",
+  "phase": "won",
+  "tick": 337,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2838,
+  "energy": 1
+ },
+ {
+  "run": 19,
+  "player": 6,
+  "round": 2,
+  "commands": "ice 1A 2S +120 1B F +120 1E +12 1E end",
+  "phase": "won",
+  "tick": 289,
+  "hp": 2,
+  "bridge": "S",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2661,
+  "energy": 1
+ },
+ {
+  "run": 20,
+  "player": 6,
+  "round": 3,
+  "commands": "ice 1A 2N +124 1B F +168 1E end",
+  "phase": "won",
+  "tick": 329,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2846,
+  "energy": 1
+ },
+ {
+  "run": 21,
+  "player": 6,
+  "round": 3,
+  "commands": "ice 1A 2S +92 1B +80 F +60 1E +8 1E end",
+  "phase": "won",
+  "tick": 265,
+  "hp": 1,
+  "bridge": "S",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2435,
+  "energy": 1
+ },
+ {
+  "run": 22,
+  "player": 8,
+  "round": 1,
+  "commands": "ice 1A 2N +128 F 1B +168 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 23,
+  "player": 8,
+  "round": 2,
+  "commands": "ice 1A 2S +100 1B +16 F +128 1E end",
+  "phase": "won",
+  "tick": 281,
+  "hp": 1,
+  "bridge": "S",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2419,
+  "energy": 1
+ },
+ {
+  "run": 24,
+  "player": 8,
+  "round": 3,
+  "commands": "ice 1A 2N +116 F 1B +172 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   0,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 25,
+  "player": 9,
+  "round": 1,
+  "commands": "ice 1@6,3 2N +24 1A +112 1B +160 1E end",
+  "phase": "lost",
+  "tick": 382,
+  "hp": 0,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 26,
+  "player": 9,
+  "round": 2,
+  "commands": "ice 1A 2N +120 F 1B +80 1@6,3 +80 1E +8 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   0,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 27,
+  "player": 9,
+  "round": 3,
+  "commands": "ice 1A 2N +120 F 1B +16 2N +80 F 1B +80 1@6,3 +96 1E end",
+  "phase": "won",
+  "tick": 425,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2775,
+  "energy": 1
+ },
+ {
+  "run": 28,
+  "player": 10,
+  "round": 1,
+  "commands": "ice 1A 2N +128 F 1B +160 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 29,
+  "player": 10,
+  "round": 2,
+  "commands": "ice 1A 2N +128 F 1B +172 1E end",
+  "phase": "won",
+  "tick": 337,
+  "hp": 3,
+  "bridge": "N",
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2838,
+  "energy": 1
+ },
+ {
+  "run": 30,
+  "player": 10,
+  "round": 3,
+  "commands": "ice 1A F +128 1B +60 2N +88 1B F +180 1E end",
+  "phase": "lost",
+  "tick": 1500,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   0,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 31,
+  "player": 3,
+  "round": 1,
+  "commands": "forge 1A +120 Q +40 1B +120 Q +40 1E end",
+  "phase": "lost",
+  "tick": 480,
+  "hp": 0,
+  "bridge": null,
+  "progress": [
+   0,
+   40
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 0
+ },
+ {
+  "run": 32,
+  "player": 3,
+  "round": 1,
+  "commands": "forge 1B 2C2 +64 F +56 Q +40 1A +120 Q +40 1E end",
+  "phase": "won",
+  "tick": 425,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2825,
+  "energy": 0
+ },
+ {
+  "run": 33,
+  "player": 3,
+  "round": 2,
+  "commands": "forge 1A 2C2 +56 F +64 Q +40 1B +120 Q +40 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 34,
+  "player": 3,
+  "round": 2,
+  "commands": "forge 1B F +120 Q +40 1A 2C1 +88 F +32 Q +40 1E end",
+  "phase": "lost",
+  "tick": 800,
+  "hp": 0,
+  "bridge": null,
+  "progress": [
+   40,
+   60
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 0
+ },
+ {
+  "run": 35,
+  "player": 3,
+  "round": 3,
+  "commands": "forge 1A 2C2 +55 F +65 Q +40 1B 2C1 +104 F +16 Q +40 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 36,
+  "player": 3,
+  "round": 3,
+  "commands": "forge 1B F +120 Q +40 1A +120 Q +40 2C2 +96 F +24 Q +40 1E end",
+  "phase": "lost",
+  "tick": 640,
+  "hp": 0,
+  "bridge": null,
+  "progress": [
+   40,
+   60
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 0
+ },
+ {
+  "run": 37,
+  "player": 4,
+  "round": 1,
+  "commands": "forge 1A 2C2 +72 F +48 Q +40 1B +120 Q +40 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 38,
+  "player": 4,
+  "round": 1,
+  "commands": "forge 1A 2C2 +72 F +27 Q +61 1H1 +160 1A +110 Q +50 end",
+  "phase": "lost",
+  "tick": 1600,
+  "hp": 2,
+  "bridge": null,
+  "progress": [
+   0,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 1
+ },
+ {
+  "run": 39,
+  "player": 4,
+  "round": 2,
+  "commands": "forge 1A 2C2 +72 F +28 Q +20 2C1 +40 F +120 Q +40 1B +160 end",
+  "phase": "lost",
+  "tick": 640,
+  "hp": 0,
+  "bridge": null,
+  "progress": [
+   60,
+   40
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 0
+ },
+ {
+  "run": 40,
+  "player": 4,
+  "round": 2,
+  "commands": "forge 2C2 +81 1A F +19 Q +59 +1 1H1 +160 2C1 +48 1A +52 F Q +60 end",
+  "phase": "lost",
+  "tick": 960,
+  "hp": 0,
+  "bridge": null,
+  "progress": [
+   60,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 0
+ },
+ {
+  "run": 41,
+  "player": 4,
+  "round": 3,
+  "commands": "forge 1A 2C2 +72 F +28 Q +20 2C2 +39 +1 +48 F +52 Q +60 1B +120 Q +40 1E end",
+  "phase": "won",
+  "tick": 529,
+  "hp": 2,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 1,
+  "points": 2521,
+  "energy": 0
+ },
+ {
+  "run": 42,
+  "player": 4,
+  "round": 3,
+  "commands": "forge 2C2 +80 1A F +79 Q +1 1H1 +160 2C2 +48 1A +52 F Q +60 1B +120 Q +40 1E end",
+  "phase": "won",
+  "tick": 689,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2611,
+  "energy": 0
+ },
+ {
+  "run": 43,
+  "player": 5,
+  "round": 1,
+  "commands": "forge 1B +110 Q +50 2C1 1A +130 F Q +30 1E end",
+  "phase": "lost",
+  "tick": 480,
+  "hp": 0,
+  "bridge": null,
+  "progress": [
+   40,
+   0
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 0
+ },
+ {
+  "run": 44,
+  "player": 5,
+  "round": 2,
+  "commands": "forge 1A 2C2 +70 F +40 Q +50 1B +140 Q +20 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 45,
+  "player": 5,
+  "round": 3,
+  "commands": "forge 1B 2C2 +56 F +54 Q +50 1A +160 +110 Q +50 1E end",
+  "phase": "won",
+  "tick": 585,
+  "hp": 2,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 1,
+  "points": 2465,
+  "energy": 0
+ },
+ {
+  "run": 46,
+  "player": 7,
+  "round": 1,
+  "commands": "forge 1A 2C2 +72 F +48 Q +40 1B +120 Q +40 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 47,
+  "player": 7,
+  "round": 1,
+  "commands": "forge 1A +120 Q +40 1B 2C1 +88 F +32 Q +40 1E end",
+  "phase": "lost",
+  "tick": 480,
+  "hp": 0,
+  "bridge": null,
+  "progress": [
+   0,
+   40
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 0
+ },
+ {
+  "run": 48,
+  "player": 7,
+  "round": 2,
+  "commands": "forge 1A F +100 Q +60 1B 2C1 +104 F +16 Q +40 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 49,
+  "player": 7,
+  "round": 2,
+  "commands": "forge 1A 2C2 +56 +44 Q F +60 +24 1B +96 Q +40 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 50,
+  "player": 7,
+  "round": 3,
+  "commands": "forge 1A 2C2 +80 F +19 Q +21 Q +40 +40 1B +80 Q +40 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 51,
+  "player": 7,
+  "round": 3,
+  "commands": "forge 1A 2C2 +88 F +32 Q +40 +48 1B +72 Q +40 2C1 +96 F +24 Q +40 1E end",
+  "phase": "won",
+  "tick": 529,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 2,
+  "points": 2746,
+  "energy": 0
+ },
+ {
+  "run": 52,
+  "player": 8,
+  "round": 1,
+  "commands": "forge 1A 2C2 +72 F +48 Q +40 1B +120 Q +40 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 53,
+  "player": 8,
+  "round": 2,
+  "commands": "forge 1A 2C2 +100 Q +28 F +32 1B +100 Q +60 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 54,
+  "player": 8,
+  "round": 3,
+  "commands": "forge 1A 2C2 +100 Q +36 F +24 +100 Q +60 1B 2C1 +96 F +24 Q +40 1E end",
+  "phase": "lost",
+  "tick": 640,
+  "hp": 0,
+  "bridge": null,
+  "progress": [
+   60,
+   40
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 0
+ },
+ {
+  "run": 55,
+  "player": 9,
+  "round": 1,
+  "commands": "forge 1@3,3 2C2 +16 1A +64 F +32 Q Q +48 1B +112 Q +48 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 56,
+  "player": 9,
+  "round": 2,
+  "commands": "forge 1A 2C2 +64 F +32 Q +8 Q +56 1B +40 1@3,3 +64 Q Q +56 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 57,
+  "player": 9,
+  "round": 3,
+  "commands": "forge 1A 2C2 +32 2! +16 2C2 +48 F +4 Q Q +60 1B +100 Q +60 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 58,
+  "player": 10,
+  "round": 1,
+  "commands": "forge 1A 2C2 +68 F +60 Q +32 1B +120 Q +40 1E end",
+  "phase": "won",
+  "tick": 369,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2881,
+  "energy": 0
+ },
+ {
+  "run": 59,
+  "player": 10,
+  "round": 2,
+  "commands": "forge 1A 2C2 +68 F +92 1B +160 1E end",
+  "phase": "lost",
+  "tick": 480,
+  "hp": 0,
+  "bridge": null,
+  "progress": [
+   0,
+   40
+  ],
+  "stars": 0,
+  "points": 0,
+  "energy": 2
+ },
+ {
+  "run": 60,
+  "player": 10,
+  "round": 3,
+  "commands": "forge 1A 2C2 +68 2@4,2 +60 Q +32 1B 2@10,5 +120 Q +40 1E end",
+  "phase": "won",
+  "tick": 361,
+  "hp": 3,
+  "bridge": null,
+  "progress": [
+   60,
+   60
+  ],
+  "stars": 3,
+  "points": 2889,
+  "energy": 0
+ }
+]

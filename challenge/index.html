@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c161b"><link rel="icon" href="badge.svg">
+<title>风口接力 · 挑战行动</title><link rel="stylesheet" href="operations.css"></head>
+<body>
+<main>
+<header>
+<a class="brand" href="../index.html"><img src="badge.svg" alt=""><strong>风口接力</strong><span>选关</span></a>
+<div class="mission"><b id="no">02</b><h1 id="name"></h1></div>
+<nav><button id="sound">音效关</button><button id="help">玩法</button><button id="retry">重开</button></nav>
+</header>
+<section id="layout">
+<div class="left">
+<div class="hud">
+<div><small>耐久</small><div id="hearts" role="img" aria-label="3 点耐久"><i></i><i></i><i></i></div></div>
+<div class="relays"><strong id="nodeA">A</strong><i></i><strong id="nodeB">B</strong></div>
+<div><small>距离</small><b id="distance"></b></div><div><small>剩余</small><b id="time"></b></div>
+</div>
+<div class="view">
+<canvas id="arena" width="1280" height="720" aria-label="车辆调度地图，先选车再点目标"></canvas>
+<div id="loading">正在装载地形与车辆…</div>
+</div>
+<div class="clock">
+<button id="pause" class="primary" disabled>开始行动</button>
+<button id="speed" aria-label="切换模拟速度">1×</button><button id="step" title="暂停时前进一个逻辑步">单步</button>
+<span id="tick">第 0 步</span><small class="rate">20 步 = 1 秒</small><span id="coords"></span>
+</div>
+</div>
+<aside>
+<div id="danger"><div><b id="hazard"></b><strong id="counter"></strong></div>
+<div class="track"><i id="meter"></i></div>
+<span id="safety"></span></div>
+<div class="aim">
+<div class="cap"><span id="phase">布令中</span><small id="goalCount"></small></div>
+<h2 id="objective"></h2>
+<div id="toast" aria-live="polite" hidden></div>
+<p id="guidance"></p>
+<div id="missionProgress">
+ <div class="task"><span>A</span><div><b id="tagA"></b><div class="track"><i id="fillA"></i></div></div><strong id="percentA"></strong></div>
+ <div class="task"><span>B</span><div><b id="tagB"></b><div class="track"><i id="fillB"></i></div></div><strong id="percentB"></strong></div>
+ <div id="bonus"></div>
+</div>
+</div>
+<div class="orders">
+<div class="units"><button id="select1" aria-pressed="true"><canvas width="100" height="100"></canvas><span><b>维修车</b><small>1 号</small></span></button>
+<button id="select2" aria-pressed="false"><canvas width="100" height="100"></canvas><span><b>护卫车</b><small>2 号</small></span></button></div>
+<div id="pad"><button id="stop">驻守 <kbd>S</kbd></button><button id="follow">跟随 <kbd>F</kbd></button></div>
+<div id="energy" hidden><button id="pulse">开盾 <kbd>Q</kbd></button><div><span id="charge"></span><div class="track"><i id="power"></i></div></div></div>
+<div id="quick"></div>
+</div>
+</aside>
+</section>
+<footer><div id="log" role="status">点击下方目标派车或直接点击地图。</div><a id="next" href="../index.html">选择行动</a></footer>
+</main>
+<dialog id="guide"><form method="dialog"><button>关闭</button></form><h2 id="helpTitle">操作指南</h2><div id="rules"></div></dialog>
+<dialog id="restart"><h2>重新开始这次行动？</h2><p>本局进度将清空，已保存的最好成绩不受影响。</p><div class="choices"><button id="cancel">继续当前局</button><button id="confirm" class="primary">重新部署</button></div></dialog>
+<dialog id="finish"><small id="flag"></small><h2 id="outcome"></h2><div id="stars"></div><p id="summary"></p><p id="debrief"></p><div class="choices"><button id="again" class="primary">再来一局</button><button id="replay">重看本局</button><a id="advance" href="../index.html">选关</a></div><details><summary>查看本局记录</summary><ol id="journal"></ol></details></dialog>
+<script src="levels.js"></script><script src="engine.js"></script><script src="draw.js"></script><script src="play.js"></script></body></html>

@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>风口接力 · 峡谷通路</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="board.css"><link rel="stylesheet" href="panel.css"></head>
+<body data-id="canyon"><main>
+<header><div class="logo"><svg viewBox="0 0 48 48"><path d="M10 42 24 8 38 42M17 25h14M13 35h22M16 6Q6 11 12 20M32 6Q42 11 36 20M20 13H28"/></svg><div><small>GAP RUN　 /　TACTICS</small><h1>风口接力</h1></div></div>
+<nav><button id="sound" title="开启音效">音效关</button><button id="guide">玩法</button><button id="pause">暂停</button><button id="restart">重开</button></nav></header>
+<article>
+<div class="meters"><div><b>耐久</b><strong id="stat0">—</strong></div><div><b>在线</b><strong id="stat1">—</strong></div><div><b>剩余</b><strong id="stat2">—</strong></div><div><b>护卫</b><strong id="stat3">—</strong></div></div>
+<div class="map">
+<canvas id="field" width="1280" height="720" aria-label="掩护维修车依次接通两座中继塔，让它驶过东侧出口。"></canvas>
+<div id="portal"><small id="chapter">赤石峡谷</small><h2 id="modalTitle">峡谷通路</h2><p id="desc">掩护维修车依次接通两座中继塔，让它驶过东侧出口。</p><button id="enter" disabled>装载中…</button></div>
+</div>
+<div class="ticker"><span id="clock">第 0 步</span><span id="coords">维修车 (0,4) · 护卫车 (0,5)</span><span id="risk">巡逻机待命</span><button id="single" disabled>单步</button></div>
+<div id="goals" aria-label="维修车快捷目的地"><small>派维修车</small><button id="goA">A 塔</button><button id="goB">B 塔</button><button id="goExit">前往出口</button></div>
+<div class="bar"><span id="message" role="status">点选车辆后，点击格子寻路。</span><div id="pad"><button id="repair">1 维修车</button><button id="guard">2 护卫车</button><button id="stop">驻守</button><button id="follow">跟随</button></div></div>
+</article>
+<footer><span id="controls">1 / 2 选车 · 点击目的地 · F 跟随 · 空格暂停布令</span><b id="high"></b></footer>
+</main>
+<dialog><div><h2 id="heading"></h2><button id="close" aria-label="关闭">×</button></div><section id="copy"></section></dialog>
+<script src="map.js"></script><script src="relay.js"></script><script src="routes.js"></script><script src="board.js"></script><script src="convoy.js"></script></body></html>

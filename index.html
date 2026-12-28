@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10191c"><title>风口接力 · 边境行动</title>
+<link rel="icon" href="challenge/badge.svg"><link rel="stylesheet" href="challenge/menu.css"></head>
+<body>
+<main id="home">
+<header><div class="unit"><img src="challenge/badge.svg" alt=""> 风口接力 <b>GAP RUN</b></div><button id="help">操作指南</button></header>
+<section class="poster">
+<img class="panorama" src="challenge/art/poster.webp" alt="夕阳中的赤石峡谷，维修车和护卫车正穿过两座信号塔">
+<div class="intro"><div class="kicker"><i></i> 双车协同　/　即时战术</div>
+<h1>风口<span>接力</span></h1>
+<p>接通双塔，带车队穿过封锁线。<br>维修车接塔，护卫车抢在炮火前就位。</p>
+<a id="enter" class="launch" href="#canyon"><i></i>驶入峡谷</a></div></section>
+<div class="select"><h2>选择行动</h2><b>自由选关　·　可暂停布令</b></div>
+<section class="choices">
+<a class="card base" href="#canyon"><div class="art"><img src="reference/art/canyon.webp" alt=""><span>01　标准关</span></div>
+<div class="copy"><h3>赤石峡谷</h3><p>两格之内拦截巡逻机，驻守两塔再撤离。</p><div><span>90 秒　/　双车护送</span><strong>开始</strong></div></div></a>
+<a class="card ice" href="challenge/index.html?mission=ice"><div class="art"><img src="challenge/art/ice.webp" alt=""><span>02　协同挑战</span></div>
+<div class="copy"><h3>霜桥双闸</h3><p>分兵压闸。北桥稳妥，南桥用风险换时间。</p><div><span id="ice">75 秒　/　双线择路</span><strong>挑战</strong></div></div></a>
+<a class="card fire" href="challenge/index.html?mission=forge"><div class="art"><img src="challenge/art/forge.webp" alt=""><span>03　极限挑战</span></div>
+<div class="copy"><h3>熔炉回响</h3><p>带盾迎浪激活双塔，选择补电和集结时机。</p><div><span id="forge">80 秒　/　能量调度</span><strong>挑战</strong></div></div></a>
+</section>
+<footer><span>PIXELRELAY LAB</span><span>本地单人　·　键鼠与触控</span></footer>
+</main>
+<div id="standard" hidden><nav><a href="#">返回选关</a><b>01　赤石峡谷</b><a href="challenge/index.html?mission=ice">挑战霜桥</a></nav><iframe title="赤石峡谷 · 原始验收关"></iframe></div>
+<dialog><form method="dialog"><button aria-label="关闭">关闭</button></form><h2>车队操作指南</h2>
+<p>先选车，再点地图上的空格或目标。金黄色的 1 号负责接塔和撤离，蓝绿色的 2 号提供保护。两辆车不能挤在同一个格子里。</p>
+<p><b>空格</b> 暂停布令，<b>1 / 2</b> 选车，<b>S</b> 驻守，<b>F</b> 切换跟随。派护卫车去指定地点就会脱离跟随。触屏可用对应按钮。</p>
+<p>初次建议先玩赤石峡谷，也可以直接选择任意挑战。挑战从暂停状态开始，布好路线再出发。熔炉的护盾需要在警报时点按或按 <b>Q</b>。</p>
+<p>每关的剩余时间按模拟时钟计算。挑战关可调速、单步和重看上次操作。成绩仅保存在允许本地存储的浏览器中。</p></dialog>
+<script src="challenge/menu.js"></script></body></html>
